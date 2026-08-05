@@ -1,0 +1,118 @@
+{
+  "Logistic Regression": {
+    "precision_fraud": 0.5860805860805861,
+    "recall_fraud": 0.9248554913294798,
+    "f1_fraud": 0.7174887892376681,
+    "accuracy": 0.964765100671141,
+    "roc_auc": 0.9867152240712461,
+    "pr_auc": 0.8799030281289947,
+    "confusion_matrix": [
+      [
+        3290,
+        113
+      ],
+      [
+        13,
+        160
+      ]
+    ]
+  },
+  "Random Forest": {
+    "precision_fraud": 0.9901960784313726,
+    "recall_fraud": 0.5838150289017341,
+    "f1_fraud": 0.7345454545454545,
+    "accuracy": 0.979586129753915,
+    "roc_auc": 0.9929057835741669,
+    "pr_auc": 0.9100871521694384,
+    "confusion_matrix": [
+      [
+        3402,
+        1
+      ],
+      [
+        72,
+        101
+      ]
+    ]
+  },
+  "Linear SVM": {
+    "precision_fraud": 0.7587939698492462,
+    "recall_fraud": 0.8728323699421965,
+    "f1_fraud": 0.8118279569892473,
+    "accuracy": 0.9804250559284117,
+    "roc_auc": 0.9845104370675992,
+    "pr_auc": 0.9023353497574428,
+    "confusion_matrix": [
+      [
+        3355,
+        48
+      ],
+      [
+        22,
+        151
+      ]
+    ]
+  },
+  "XGBoost": {
+    "precision_fraud": 0.901840490797546,
+    "recall_fraud": 0.8497109826589595,
+    "f1_fraud": 0.875,
+    "accuracy": 0.988255033557047,
+    "roc_auc": 0.9882354739697546,
+    "pr_auc": 0.9333905861996866,
+    "confusion_matrix": [
+      [
+        3387,
+        16
+      ],
+      [
+        26,
+        147
+      ]
+    ]
+  },
+  "XGBoost (Tuned)": {
+    "precision_fraud": 0.9342105263157895,
+    "recall_fraud": 0.8208092485549133,
+    "f1_fraud": 0.8738461538461538,
+    "accuracy": 0.9885346756152126,
+    "roc_auc": 0.9897591210747401,
+    "pr_auc": 0.9400737920981402,
+    "confusion_matrix": [
+      [
+        3393,
+        10
+      ],
+      [
+        31,
+        142
+      ]
+    ],
+    "best_params": {
+      "n_estimators": 150,
+      "max_depth": 8,
+      "learning_rate": 0.15,
+      "subsample": 0.8,
+      "colsample_bytree": 1.0
+    }
+  },
+  "XGBoost (Tuned + Threshold Opt.)": {
+    "precision_fraud": 0.9466666666666667,
+    "recall_fraud": 0.8208092485549133,
+    "f1_fraud": 0.8792569659442725,
+    "accuracy": 0.9890939597315436,
+    "roc_auc": 0.9897591210747401,
+    "pr_auc": 0.9400737920981402,
+    "confusion_matrix": [
+      [
+        3395,
+        8
+      ],
+      [
+        31,
+        142
+      ]
+    ],
+    "threshold": 0.5256894826889038
+  }
+}

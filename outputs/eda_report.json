@@ -1,0 +1,107 @@
+{
+  "shape": [
+    17880,
+    18
+  ],
+  "class_balance": {
+    "0": 17014,
+    "1": 866
+  },
+  "class_balance_pct": {
+    "0": 95.16,
+    "1": 4.84
+  },
+  "missing_pct": {
+    "salary_range": 84.0,
+    "department": 64.6,
+    "required_education": 45.3,
+    "benefits": 40.3,
+    "required_experience": 39.4,
+    "function": 36.1,
+    "industry": 27.4,
+    "employment_type": 19.4,
+    "company_profile": 18.5,
+    "requirements": 15.1,
+    "location": 1.9
+  },
+  "avg_desc_len_real": 1221.219701422358,
+  "avg_desc_len_fake": 1154.8348729792149,
+  "avg_profile_len_real": 640.7526742682496,
+  "avg_profile_len_fake": 230.89145496535798,
+  "fraud_rate_no_profile": 17.744860943168078,
+  "fraud_rate_with_profile": 1.914630798792204,
+  "fraud_rate_no_logo": 15.92896174863388,
+  "fraud_rate_with_logo": 1.990154711673699,
+  "fraud_rate_no_questions": 6.778169014084508,
+  "fraud_rate_with_questions": 2.843494085532302,
+  "fraud_rate_telecommute": 8.34419817470665,
+  "fraud_rate_no_telecommute": 4.6864956465844685,
+  "employment_type_fraud_rate": {
+    "mean": {
+      "Contract": 2.89,
+      "Full-time": 4.22,
+      "Other": 6.61,
+      "Part-time": 9.28,
+      "Temporary": 0.83
+    },
+    "count": {
+      "Contract": 1524,
+      "Full-time": 11620,
+      "Other": 227,
+      "Part-time": 797,
+      "Temporary": 241
+    }
+  },
+  "top_fraud_industries": {
+    "mean": {
+      "Oil & Energy": 37.98,
+      "Accounting": 35.85,
+      "Leisure, Travel & Tourism": 27.63,
+      "Computer Networking": 27.27,
+      "Hospitality": 15.91,
+      "Real Estate": 13.71,
+      "Health, Wellness and Fitness": 11.81,
+      "Mechanical or Industrial Engineering": 10.81,
+      "Biotechnology": 10.53,
+      "Hospital & Health Care": 10.26
+    },
+    "count": {
+      "Oil & Energy": 287,
+      "Accounting": 159,
+      "Leisure, Travel & Tourism": 76,
+      "Computer Networking": 44,
+      "Hospitality": 88,
+      "Real Estate": 175,
+      "Health, Wellness and Fitness": 127,
+      "Mechanical or Industrial Engineering": 37,
+      "Biotechnology": 38,
+      "Hospital & Health Care": 497
+    }
+  },
+  "top_fraud_titles": {
+    "mean": {
+      "Data Entry Admin/Clerical Positions - Work From Home": 100.0,
+      "Network Marketing": 100.0,
+      "Home Based Payroll Typist/Data Entry Clerks Positions Available": 100.0,
+      "Payroll Clerk": 100.0,
+      "Payroll Data Coordinator Positions - Earn $100-$200 Daily ": 100.0,
+      "Cruise Staff Wanted *URGENT*": 100.0,
+      "Home Based Payroll Data Entry Clerk Position - Earn $100-$200 Daily ": 100.0,
+      "Account Sales Managers $80-$130,000/yr": 100.0,
+      "Data Entry": 60.0,
+      "Call Center Representative": 50.0
+    },
+    "count": {
+      "Data Entry Admin/Clerical Positions - Work From Home": 21,
+      "Network Marketing": 10,
+      "Home Based Payroll Typist/Data Entry Clerks Positions Available": 21,
+      "Payroll Clerk": 10,
+      "Payroll Data Coordinator Positions - Earn $100-$200 Daily ": 10,
+      "Cruise Staff Wanted *URGENT*": 21,
+      "Home Based Payroll Data Entry Clerk Position - Earn $100-$200 Daily ": 12,
+      "Account Sales Managers $80-$130,000/yr": 10,
+      "Data Entry": 15,
+      "Call Center Representative": 12
+    }
+  }
+}
